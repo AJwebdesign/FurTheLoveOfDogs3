@@ -7,6 +7,7 @@
     "frontend"
   ],
   "scripts": {
+    "check": "node scripts/check-requirements.js",
     "install-all": "yarn install && cd frontend && yarn install && cd ../backend && pip install -r requirements.txt",
     "setup": "cp backend/.env.example backend/.env && cp frontend/.env.example frontend/.env",
     "build": "cd frontend && yarn build",
