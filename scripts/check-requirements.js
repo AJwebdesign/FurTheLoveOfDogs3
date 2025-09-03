@@ -208,7 +208,7 @@ function main() {
   checkEnvironmentFiles();
   
   log('');
-  log('=' * 50);
+  log('='.repeat(50));
   
   const passedChecks = checks.filter(Boolean).length;
   const totalChecks = checks.length;
