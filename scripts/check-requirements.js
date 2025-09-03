@@ -194,7 +194,7 @@ function checkEnvironmentFiles() {
 
 function main() {
   log('🐕 Fur the Love of Dogs - System Requirements Check', colors.bold);
-  log('=' * 50);
+  log('='.repeat(50));
   
   const checks = [
     checkNode(),
