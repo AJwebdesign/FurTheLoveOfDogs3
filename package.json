@@ -39,6 +39,8 @@
     "node": ">=20.0.0",
     "yarn": ">=1.22.0"
   },
-  "devDependencies": {},
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
   "dependencies": {}
 }
